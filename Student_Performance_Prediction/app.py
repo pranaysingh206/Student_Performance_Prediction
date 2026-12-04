@@ -24,7 +24,7 @@ st.set_page_config(
 # 2. FILES AND CONSTANTS
 # =====================================================
 
-DATA_DIR = "data"
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 os.makedirs(DATA_DIR, exist_ok=True)
 
 REGISTRATION_FILE = os.path.join(

@@ -19,7 +19,60 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+# ADMIN LOGIN SYSTEM
 
+import hmac
+
+if "logged_in" not in st.session_state:
+    st.session_state.logged_in = False
+
+if not st.session_state.logged_in:
+
+    left, center, right = st.columns([1, 2, 1])
+
+    with center:
+        st.title("🎓 Student Performance AI")
+        st.caption("Academic Performance Intelligence System")
+
+        st.divider()
+        st.subheader("Admin Login")
+
+        with st.form("login_form"):
+            username = st.text_input("Username")
+            password = st.text_input(
+                "Password", type="password"
+            )
+
+            login = st.form_submit_button(
+                "Login", use_container_width=True
+            )
+
+        if login:
+            if (
+                hmac.compare_digest(
+                    username.encode(),
+                    st.secrets["ADMIN_USERNAME"].encode()
+                )
+                and hmac.compare_digest(
+                    password.encode(),
+                    st.secrets["ADMIN_PASSWORD"].encode()
+                )
+            ):
+                st.session_state.logged_in = True
+                st.rerun()
+            else:
+                st.error("Invalid username or password")
+
+        st.divider()
+        st.caption("BCA Minor Project")
+
+    st.stop()
+
+if st.sidebar.button("Logout", use_container_width=True):
+    st.session_state.logged_in = False
+    st.rerun()
+
+# END LOGIN SYSTEM
 # =====================================================
 # 2. FILES AND CONSTANTS
 # =====================================================

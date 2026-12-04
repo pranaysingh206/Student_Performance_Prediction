@@ -1,3 +1,301 @@
 Date,Student ID,Student Name,Course,Semester,Attendance,Study Hours,Previous Marks,Assignments,Predicted Marks,Category
-2026-11-26 08:17:41,STU006,tanmay,MCA,Semester 1,29,4,65,7,55.48,Average
-2026-11-26 08:18:31,STU001,Rahul Kumar,BCA,Semester 5,75,4,65,7,59.42,Average
+2026-12-04 09:00:00,STU001,Sample Student 001,BBA,Semester 2,66,2,40,5,38.06,At Risk
+2026-12-04 09:00:00,STU002,Sample Student 002,B.Tech,Semester 3,69,6,76,5,66.41,Good
+2026-12-04 09:00:00,STU003,Sample Student 003,MCA,Semester 4,93,1,73,3,54.05,Average
+2026-12-04 09:00:00,STU004,Sample Student 004,BCA,Semester 5,61,1,40,6,35.07,At Risk
+2026-12-04 09:00:00,STU005,Sample Student 005,BBA,Semester 6,80,3,90,4,59.69,Average
+2026-12-04 09:00:00,STU006,Sample Student 006,B.Tech,Semester 1,40,3,23,5,35.62,At Risk
+2026-12-04 09:00:00,STU007,Sample Student 007,MCA,Semester 4,73,4,49,5,51.11,Average
+2026-12-04 09:00:00,STU008,Sample Student 008,BCA,Semester 3,64,2,59,7,47.2,Average
+2026-12-04 09:00:00,STU009,Sample Student 009,BBA,Semester 4,41,4,27,1,32.46,At Risk
+2026-12-04 09:00:00,STU010,Sample Student 010,B.Tech,Semester 5,51,2,40,1,26.6,At Risk
+2026-12-04 09:00:00,STU011,Sample Student 011,MCA,Semester 4,75,7,54,5,63.95,Good
+2026-12-04 09:00:00,STU012,Sample Student 012,BCA,Semester 1,66,7,47,10,70.9,Good
+2026-12-04 09:00:00,STU013,Sample Student 013,BBA,Semester 2,95,7,92,9,84.29,Excellent
+2026-12-04 09:00:00,STU014,Sample Student 014,B.Tech,Semester 3,57,1,33,4,30.29,At Risk
+2026-12-04 09:00:00,STU015,Sample Student 015,MCA,Semester 4,67,8,87,3,73.65,Good
+2026-12-04 09:00:00,STU016,Sample Student 016,BCA,Semester 5,75,2,49,6,42.1,Average
+2026-12-04 09:00:00,STU017,Sample Student 017,BBA,Semester 6,72,8,27,4,56.67,Average
+2026-12-04 09:00:00,STU018,Sample Student 018,B.Tech,Semester 1,51,7,58,10,68.66,Good
+2026-12-04 09:00:00,STU019,Sample Student 019,MCA,Semester 4,44,8,23,5,46.47,Average
+2026-12-04 09:00:00,STU020,Sample Student 020,BCA,Semester 3,42,4,61,9,56.8,Average
+2026-12-04 09:00:00,STU021,Sample Student 021,BBA,Semester 4,94,8,20,3,58.93,Average
+2026-12-04 09:00:00,STU022,Sample Student 022,B.Tech,Semester 5,81,5,67,6,66.68,Good
+2026-12-04 09:00:00,STU023,Sample Student 023,MCA,Semester 4,99,2,56,4,54.78,Average
+2026-12-04 09:00:00,STU024,Sample Student 024,BCA,Semester 1,60,4,44,1,40.44,Average
+2026-12-04 09:00:00,STU025,Sample Student 025,BBA,Semester 2,68,4,26,2,36.97,At Risk
+2026-12-04 09:00:00,STU026,Sample Student 026,B.Tech,Semester 3,72,2,77,1,46.25,Average
+2026-12-04 09:00:00,STU027,Sample Student 027,MCA,Semester 4,95,5,30,9,57.32,Average
+2026-12-04 09:00:00,STU028,Sample Student 028,BCA,Semester 5,82,1,71,10,51.72,Average
+2026-12-04 09:00:00,STU029,Sample Student 029,BBA,Semester 6,76,4,27,9,44.52,Average
+2026-12-04 09:00:00,STU030,Sample Student 030,B.Tech,Semester 1,69,4,37,3,40.83,Average
+2026-12-04 09:00:00,STU031,Sample Student 031,MCA,Semester 4,59,7,22,9,50.95,Average
+2026-12-04 09:00:00,STU032,Sample Student 032,BCA,Semester 3,90,3,57,5,53.51,Average
+2026-12-04 09:00:00,STU033,Sample Student 033,BBA,Semester 4,90,2,27,1,35.68,At Risk
+2026-12-04 09:00:00,STU034,Sample Student 034,B.Tech,Semester 5,87,2,75,1,48.53,Average
+2026-12-04 09:00:00,STU035,Sample Student 035,MCA,Semester 4,69,2,47,1,35.46,At Risk
+2026-12-04 09:00:00,STU036,Sample Student 036,BCA,Semester 1,81,8,55,2,67.19,Good
+2026-12-04 09:00:00,STU037,Sample Student 037,BBA,Semester 2,47,4,31,8,38.1,At Risk
+2026-12-04 09:00:00,STU038,Sample Student 038,B.Tech,Semester 3,69,5,94,2,64.3,Good
+2026-12-04 09:00:00,STU039,Sample Student 039,MCA,Semester 4,93,3,47,6,55.86,Average
+2026-12-04 09:00:00,STU040,Sample Student 040,BCA,Semester 5,47,8,24,4,46.28,Average
+2026-12-04 09:00:00,STU041,Sample Student 041,BBA,Semester 6,77,3,48,9,55.32,Average
+2026-12-04 09:00:00,STU042,Sample Student 042,B.Tech,Semester 1,74,6,56,2,57.32,Average
+2026-12-04 09:00:00,STU043,Sample Student 043,MCA,Semester 4,54,1,66,6,41.24,Average
+2026-12-04 09:00:00,STU044,Sample Student 044,BCA,Semester 3,67,4,47,2,42.01,Average
+2026-12-04 09:00:00,STU045,Sample Student 045,BBA,Semester 4,95,5,68,1,62.39,Good
+2026-12-04 09:00:00,STU046,Sample Student 046,B.Tech,Semester 5,44,4,74,6,57.07,Average
+2026-12-04 09:00:00,STU047,Sample Student 047,MCA,Semester 4,42,1,51,4,37.39,At Risk
+2026-12-04 09:00:00,STU048,Sample Student 048,BCA,Semester 1,55,2,39,6,33.4,At Risk
+2026-12-04 09:00:00,STU049,Sample Student 049,BBA,Semester 2,51,6,54,10,63.99,Good
+2026-12-04 09:00:00,STU050,Sample Student 050,B.Tech,Semester 3,76,1,79,4,56.09,Average
+2026-12-04 09:00:00,STU051,Sample Student 051,MCA,Semester 4,85,1,39,1,33.0,At Risk
+2026-12-04 09:00:00,STU052,Sample Student 052,BCA,Semester 5,99,2,35,7,42.66,Average
+2026-12-04 09:00:00,STU053,Sample Student 053,BBA,Semester 6,88,7,70,10,74.37,Good
+2026-12-04 09:00:00,STU054,Sample Student 054,B.Tech,Semester 1,65,2,46,8,41.36,Average
+2026-12-04 09:00:00,STU055,Sample Student 055,MCA,Semester 4,45,1,52,6,38.29,At Risk
+2026-12-04 09:00:00,STU056,Sample Student 056,BCA,Semester 3,79,5,28,9,48.81,Average
+2026-12-04 09:00:00,STU057,Sample Student 057,BBA,Semester 4,91,3,37,6,47.86,Average
+2026-12-04 09:00:00,STU058,Sample Student 058,B.Tech,Semester 5,79,2,39,7,40.57,Average
+2026-12-04 09:00:00,STU059,Sample Student 059,MCA,Semester 4,58,2,26,6,29.44,At Risk
+2026-12-04 09:00:00,STU060,Sample Student 060,BCA,Semester 1,42,6,73,2,54.71,Average
+2026-12-04 09:00:00,STU061,Sample Student 061,BBA,Semester 2,97,2,63,3,58.39,Average
+2026-12-04 09:00:00,STU062,Sample Student 062,B.Tech,Semester 3,74,4,39,1,44.48,Average
+2026-12-04 09:00:00,STU063,Sample Student 063,MCA,Semester 4,81,5,52,10,61.01,Good
+2026-12-04 09:00:00,STU064,Sample Student 064,BCA,Semester 5,92,3,27,4,38.95,At Risk
+2026-12-04 09:00:00,STU065,Sample Student 065,BBA,Semester 6,52,7,78,5,66.34,Good
+2026-12-04 09:00:00,STU066,Sample Student 066,B.Tech,Semester 1,82,5,89,4,71.36,Good
+2026-12-04 09:00:00,STU067,Sample Student 067,MCA,Semester 4,68,5,40,5,49.55,Average
+2026-12-04 09:00:00,STU068,Sample Student 068,BCA,Semester 3,50,4,43,10,49.14,Average
+2026-12-04 09:00:00,STU069,Sample Student 069,BBA,Semester 4,92,3,38,9,51.04,Average
+2026-12-04 09:00:00,STU070,Sample Student 070,B.Tech,Semester 5,52,6,44,7,53.03,Average
+2026-12-04 09:00:00,STU071,Sample Student 071,MCA,Semester 4,99,1,43,2,42.05,Average
+2026-12-04 09:00:00,STU072,Sample Student 072,BCA,Semester 1,89,8,45,7,71.21,Good
+2026-12-04 09:00:00,STU073,Sample Student 073,BBA,Semester 2,97,3,90,10,68.69,Good
+2026-12-04 09:00:00,STU074,Sample Student 074,B.Tech,Semester 3,94,6,27,3,52.23,Average
+2026-12-04 09:00:00,STU075,Sample Student 075,MCA,Semester 4,97,3,25,6,43.14,Average
+2026-12-04 09:00:00,STU076,Sample Student 076,BCA,Semester 5,59,6,31,8,51.8,Average
+2026-12-04 09:00:00,STU077,Sample Student 077,BBA,Semester 6,55,5,91,9,72.34,Good
+2026-12-04 09:00:00,STU078,Sample Student 078,B.Tech,Semester 1,67,1,20,5,31.74,At Risk
+2026-12-04 09:00:00,STU079,Sample Student 079,MCA,Semester 4,72,3,38,10,50.3,Average
+2026-12-04 09:00:00,STU080,Sample Student 080,BCA,Semester 3,76,5,80,4,64.87,Good
+2026-12-04 09:00:00,STU081,Sample Student 081,BBA,Semester 4,83,3,68,4,52.33,Average
+2026-12-04 09:00:00,STU082,Sample Student 082,B.Tech,Semester 5,60,7,66,7,67.88,Good
+2026-12-04 09:00:00,STU083,Sample Student 083,MCA,Semester 4,48,6,24,3,39.96,At Risk
+2026-12-04 09:00:00,STU084,Sample Student 084,BCA,Semester 1,50,5,57,3,52.73,Average
+2026-12-04 09:00:00,STU085,Sample Student 085,BBA,Semester 2,97,7,60,6,74.25,Good
+2026-12-04 09:00:00,STU086,Sample Student 086,B.Tech,Semester 3,48,3,22,3,39.33,At Risk
+2026-12-04 09:00:00,STU087,Sample Student 087,MCA,Semester 4,78,8,41,1,57.53,Average
+2026-12-04 09:00:00,STU088,Sample Student 088,BCA,Semester 5,47,5,20,8,39.78,At Risk
+2026-12-04 09:00:00,STU089,Sample Student 089,BBA,Semester 6,88,8,44,5,64.76,Good
+2026-12-04 09:00:00,STU090,Sample Student 090,B.Tech,Semester 1,99,8,38,8,72.03,Good
+2026-12-04 09:00:00,STU091,Sample Student 091,MCA,Semester 4,94,4,43,8,56.27,Average
+2026-12-04 09:00:00,STU092,Sample Student 092,BCA,Semester 3,54,3,77,4,53.1,Average
+2026-12-04 09:00:00,STU093,Sample Student 093,BBA,Semester 4,72,6,20,6,47.12,Average
+2026-12-04 09:00:00,STU094,Sample Student 094,B.Tech,Semester 5,53,2,72,7,50.01,Average
+2026-12-04 09:00:00,STU095,Sample Student 095,MCA,Semester 4,77,2,61,8,54.02,Average
+2026-12-04 09:00:00,STU096,Sample Student 096,BCA,Semester 1,89,7,74,8,76.2,Excellent
+2026-12-04 09:00:00,STU097,Sample Student 097,BBA,Semester 2,73,2,72,9,58.1,Average
+2026-12-04 09:00:00,STU098,Sample Student 098,B.Tech,Semester 3,54,1,51,9,42.36,Average
+2026-12-04 09:00:00,STU099,Sample Student 099,MCA,Semester 4,61,4,40,6,41.2,Average
+2026-12-04 09:00:00,STU100,Sample Student 100,BCA,Semester 5,80,4,22,9,44.48,Average
+2026-12-04 09:00:00,STU101,Sample Student 101,BBA,Semester 6,60,7,44,7,61.76,Good
+2026-12-04 09:00:00,STU102,Sample Student 102,B.Tech,Semester 1,60,4,49,10,50.33,Average
+2026-12-04 09:00:00,STU103,Sample Student 103,MCA,Semester 4,44,3,81,6,54.94,Average
+2026-12-04 09:00:00,STU104,Sample Student 104,BCA,Semester 3,99,1,70,1,51.51,Average
+2026-12-04 09:00:00,STU105,Sample Student 105,BBA,Semester 4,68,2,35,6,37.54,At Risk
+2026-12-04 09:00:00,STU106,Sample Student 106,B.Tech,Semester 5,54,4,44,10,48.88,Average
+2026-12-04 09:00:00,STU107,Sample Student 107,MCA,Semester 4,43,3,87,2,52.22,Average
+2026-12-04 09:00:00,STU108,Sample Student 108,BCA,Semester 1,47,4,50,8,49.83,Average
+2026-12-04 09:00:00,STU109,Sample Student 109,BBA,Semester 2,63,5,37,7,52.91,Average
+2026-12-04 09:00:00,STU110,Sample Student 110,B.Tech,Semester 3,97,4,91,10,72.77,Good
+2026-12-04 09:00:00,STU111,Sample Student 111,MCA,Semester 4,86,7,82,2,68.27,Good
+2026-12-04 09:00:00,STU112,Sample Student 112,BCA,Semester 5,83,5,87,4,70.56,Good
+2026-12-04 09:00:00,STU113,Sample Student 113,BBA,Semester 6,56,3,89,10,60.94,Good
+2026-12-04 09:00:00,STU114,Sample Student 114,B.Tech,Semester 1,96,8,57,4,70.23,Good
+2026-12-04 09:00:00,STU115,Sample Student 115,MCA,Semester 4,84,6,52,3,60.8,Good
+2026-12-04 09:00:00,STU116,Sample Student 116,BCA,Semester 3,60,1,39,10,39.77,At Risk
+2026-12-04 09:00:00,STU117,Sample Student 117,BBA,Semester 4,41,2,74,1,44.9,Average
+2026-12-04 09:00:00,STU118,Sample Student 118,B.Tech,Semester 5,86,5,54,6,61.11,Good
+2026-12-04 09:00:00,STU119,Sample Student 119,MCA,Semester 4,65,1,42,5,40.15,Average
+2026-12-04 09:00:00,STU120,Sample Student 120,BCA,Semester 1,73,6,70,8,65.84,Good
+2026-12-04 09:00:00,STU121,Sample Student 121,BBA,Semester 2,87,2,42,7,44.38,Average
+2026-12-04 09:00:00,STU122,Sample Student 122,B.Tech,Semester 3,72,6,84,8,76.95,Excellent
+2026-12-04 09:00:00,STU123,Sample Student 123,MCA,Semester 4,66,6,27,9,56.13,Average
+2026-12-04 09:00:00,STU124,Sample Student 124,BCA,Semester 5,61,5,46,3,50.53,Average
+2026-12-04 09:00:00,STU125,Sample Student 125,BBA,Semester 6,98,7,87,3,75.03,Excellent
+2026-12-04 09:00:00,STU126,Sample Student 126,B.Tech,Semester 1,80,5,86,10,74.11,Good
+2026-12-04 09:00:00,STU127,Sample Student 127,MCA,Semester 4,83,7,84,6,77.18,Excellent
+2026-12-04 09:00:00,STU128,Sample Student 128,BCA,Semester 3,46,2,65,8,48.95,Average
+2026-12-04 09:00:00,STU129,Sample Student 129,BBA,Semester 4,78,4,53,6,54.03,Average
+2026-12-04 09:00:00,STU130,Sample Student 130,B.Tech,Semester 5,91,2,50,1,43.58,Average
+2026-12-04 09:00:00,STU131,Sample Student 131,MCA,Semester 4,45,3,32,5,37.66,At Risk
+2026-12-04 09:00:00,STU132,Sample Student 132,BCA,Semester 1,74,1,46,5,40.03,Average
+2026-12-04 09:00:00,STU133,Sample Student 133,BBA,Semester 2,56,6,60,8,60.82,Good
+2026-12-04 09:00:00,STU134,Sample Student 134,B.Tech,Semester 3,64,2,25,6,33.15,At Risk
+2026-12-04 09:00:00,STU135,Sample Student 135,MCA,Semester 4,56,7,40,1,55.63,Average
+2026-12-04 09:00:00,STU136,Sample Student 136,BCA,Semester 5,92,6,56,6,64.1,Good
+2026-12-04 09:00:00,STU137,Sample Student 137,BBA,Semester 6,93,2,66,1,54.26,Average
+2026-12-04 09:00:00,STU138,Sample Student 138,B.Tech,Semester 1,41,1,34,3,22.13,At Risk
+2026-12-04 09:00:00,STU139,Sample Student 139,MCA,Semester 4,92,8,51,7,74.33,Good
+2026-12-04 09:00:00,STU140,Sample Student 140,BCA,Semester 3,62,7,36,7,62.69,Good
+2026-12-04 09:00:00,STU141,Sample Student 141,BBA,Semester 4,84,5,20,7,46.86,Average
+2026-12-04 09:00:00,STU142,Sample Student 142,B.Tech,Semester 5,41,5,61,9,58.56,Average
+2026-12-04 09:00:00,STU143,Sample Student 143,MCA,Semester 4,59,2,52,5,41.63,Average
+2026-12-04 09:00:00,STU144,Sample Student 144,BCA,Semester 1,45,3,46,7,46.1,Average
+2026-12-04 09:00:00,STU145,Sample Student 145,BBA,Semester 2,40,5,43,6,46.32,Average
+2026-12-04 09:00:00,STU146,Sample Student 146,B.Tech,Semester 3,75,4,52,2,50.67,Average
+2026-12-04 09:00:00,STU147,Sample Student 147,MCA,Semester 4,56,6,88,9,72.17,Good
+2026-12-04 09:00:00,STU148,Sample Student 148,BCA,Semester 5,49,5,86,9,66.95,Good
+2026-12-04 09:00:00,STU149,Sample Student 149,BBA,Semester 6,46,3,27,8,37.7,At Risk
+2026-12-04 09:00:00,STU150,Sample Student 150,B.Tech,Semester 1,55,1,45,6,35.09,At Risk
+2026-12-04 09:00:00,STU151,Sample Student 151,MCA,Semester 4,79,2,47,3,41.44,Average
+2026-12-04 09:00:00,STU152,Sample Student 152,BCA,Semester 3,78,1,82,4,54.75,Average
+2026-12-04 09:00:00,STU153,Sample Student 153,BBA,Semester 4,88,8,46,7,72.66,Good
+2026-12-04 09:00:00,STU154,Sample Student 154,B.Tech,Semester 5,90,4,50,4,54.23,Average
+2026-12-04 09:00:00,STU155,Sample Student 155,MCA,Semester 4,62,7,60,9,67.68,Good
+2026-12-04 09:00:00,STU156,Sample Student 156,BCA,Semester 1,75,6,91,10,79.39,Excellent
+2026-12-04 09:00:00,STU157,Sample Student 157,BBA,Semester 2,53,2,95,10,59.27,Average
+2026-12-04 09:00:00,STU158,Sample Student 158,B.Tech,Semester 3,53,3,52,7,48.71,Average
+2026-12-04 09:00:00,STU159,Sample Student 159,MCA,Semester 4,94,3,41,7,50.77,Average
+2026-12-04 09:00:00,STU160,Sample Student 160,BCA,Semester 5,55,2,76,8,54.2,Average
+2026-12-04 09:00:00,STU161,Sample Student 161,BBA,Semester 6,85,6,85,4,73.38,Good
+2026-12-04 09:00:00,STU162,Sample Student 162,B.Tech,Semester 1,65,7,51,1,58.22,Average
+2026-12-04 09:00:00,STU163,Sample Student 163,MCA,Semester 4,93,4,38,10,52.68,Average
+2026-12-04 09:00:00,STU164,Sample Student 164,BCA,Semester 3,41,5,46,6,46.5,Average
+2026-12-04 09:00:00,STU165,Sample Student 165,BBA,Semester 4,54,7,66,5,62.3,Good
+2026-12-04 09:00:00,STU166,Sample Student 166,B.Tech,Semester 5,79,3,31,3,45.16,Average
+2026-12-04 09:00:00,STU167,Sample Student 167,MCA,Semester 4,57,5,22,9,42.0,Average
+2026-12-04 09:00:00,STU168,Sample Student 168,BCA,Semester 1,77,7,64,1,64.33,Good
+2026-12-04 09:00:00,STU169,Sample Student 169,BBA,Semester 2,72,6,70,2,61.33,Good
+2026-12-04 09:00:00,STU170,Sample Student 170,B.Tech,Semester 3,74,7,48,4,60.55,Good
+2026-12-04 09:00:00,STU171,Sample Student 171,MCA,Semester 4,81,2,40,2,36.48,At Risk
+2026-12-04 09:00:00,STU172,Sample Student 172,BCA,Semester 5,96,6,70,8,73.49,Good
+2026-12-04 09:00:00,STU173,Sample Student 173,BBA,Semester 6,65,2,29,1,36.39,At Risk
+2026-12-04 09:00:00,STU174,Sample Student 174,B.Tech,Semester 1,65,1,53,5,40.31,Average
+2026-12-04 09:00:00,STU175,Sample Student 175,MCA,Semester 4,48,2,33,10,38.1,At Risk
+2026-12-04 09:00:00,STU176,Sample Student 176,BCA,Semester 3,66,2,90,1,55.17,Average
+2026-12-04 09:00:00,STU177,Sample Student 177,BBA,Semester 4,71,2,66,8,53.89,Average
+2026-12-04 09:00:00,STU178,Sample Student 178,B.Tech,Semester 5,83,5,65,9,64.33,Good
+2026-12-04 09:00:00,STU179,Sample Student 179,MCA,Semester 4,61,7,66,5,65.35,Good
+2026-12-04 09:00:00,STU180,Sample Student 180,BCA,Semester 1,86,2,75,2,49.5,Average
+2026-12-04 09:00:00,STU181,Sample Student 181,BBA,Semester 2,76,5,28,2,42.32,Average
+2026-12-04 09:00:00,STU182,Sample Student 182,B.Tech,Semester 3,48,3,87,7,62.86,Good
+2026-12-04 09:00:00,STU183,Sample Student 183,MCA,Semester 4,71,1,62,4,43.47,Average
+2026-12-04 09:00:00,STU184,Sample Student 184,BCA,Semester 5,97,7,40,8,74.42,Good
+2026-12-04 09:00:00,STU185,Sample Student 185,BBA,Semester 6,95,1,32,3,33.92,At Risk
+2026-12-04 09:00:00,STU186,Sample Student 186,B.Tech,Semester 1,81,8,87,3,76.49,Excellent
+2026-12-04 09:00:00,STU187,Sample Student 187,MCA,Semester 4,62,4,49,6,45.08,Average
+2026-12-04 09:00:00,STU188,Sample Student 188,BCA,Semester 3,87,3,32,1,45.71,Average
+2026-12-04 09:00:00,STU189,Sample Student 189,BBA,Semester 4,81,3,78,7,60.3,Good
+2026-12-04 09:00:00,STU190,Sample Student 190,B.Tech,Semester 5,53,4,73,9,62.55,Good
+2026-12-04 09:00:00,STU191,Sample Student 191,MCA,Semester 4,76,1,80,2,54.38,Average
+2026-12-04 09:00:00,STU192,Sample Student 192,BCA,Semester 1,76,8,33,4,60.9,Good
+2026-12-04 09:00:00,STU193,Sample Student 193,BBA,Semester 2,41,8,66,4,58.85,Average
+2026-12-04 09:00:00,STU194,Sample Student 194,B.Tech,Semester 3,52,5,44,3,49.72,Average
+2026-12-04 09:00:00,STU195,Sample Student 195,MCA,Semester 4,67,6,68,6,69.79,Good
+2026-12-04 09:00:00,STU196,Sample Student 196,BCA,Semester 5,66,3,34,6,45.53,Average
+2026-12-04 09:00:00,STU197,Sample Student 197,BBA,Semester 6,51,7,36,2,57.18,Average
+2026-12-04 09:00:00,STU198,Sample Student 198,B.Tech,Semester 1,91,3,51,1,50.32,Average
+2026-12-04 09:00:00,STU199,Sample Student 199,MCA,Semester 4,75,5,66,3,64.63,Good
+2026-12-04 09:00:00,STU200,Sample Student 200,BCA,Semester 3,46,4,91,4,63.59,Good
+2026-12-04 09:00:00,STU201,Sample Student 201,BBA,Semester 4,71,2,22,10,42.58,Average
+2026-12-04 09:00:00,STU202,Sample Student 202,B.Tech,Semester 5,94,6,35,7,56.8,Average
+2026-12-04 09:00:00,STU203,Sample Student 203,MCA,Semester 4,84,1,55,9,48.99,Average
+2026-12-04 09:00:00,STU204,Sample Student 204,BCA,Semester 1,60,1,79,6,52.36,Average
+2026-12-04 09:00:00,STU205,Sample Student 205,BBA,Semester 2,85,6,84,2,66.69,Good
+2026-12-04 09:00:00,STU206,Sample Student 206,B.Tech,Semester 3,59,7,49,8,60.97,Good
+2026-12-04 09:00:00,STU207,Sample Student 207,MCA,Semester 4,43,5,79,7,62.0,Good
+2026-12-04 09:00:00,STU208,Sample Student 208,BCA,Semester 5,76,5,67,2,59.64,Average
+2026-12-04 09:00:00,STU209,Sample Student 209,BBA,Semester 6,40,2,36,2,20.45,At Risk
+2026-12-04 09:00:00,STU210,Sample Student 210,B.Tech,Semester 1,100,1,39,8,41.82,Average
+2026-12-04 09:00:00,STU211,Sample Student 211,MCA,Semester 4,89,8,55,7,73.63,Good
+2026-12-04 09:00:00,STU212,Sample Student 212,BCA,Semester 3,62,5,43,4,50.1,Average
+2026-12-04 09:00:00,STU213,Sample Student 213,BBA,Semester 4,70,2,36,8,38.95,At Risk
+2026-12-04 09:00:00,STU214,Sample Student 214,B.Tech,Semester 5,98,1,34,2,35.82,At Risk
+2026-12-04 09:00:00,STU215,Sample Student 215,MCA,Semester 4,41,1,74,8,46.1,Average
+2026-12-04 09:00:00,STU216,Sample Student 216,BCA,Semester 1,99,2,32,9,46.69,Average
+2026-12-04 09:00:00,STU217,Sample Student 217,BBA,Semester 2,57,4,85,6,63.86,Good
+2026-12-04 09:00:00,STU218,Sample Student 218,B.Tech,Semester 3,81,5,49,9,61.1,Good
+2026-12-04 09:00:00,STU219,Sample Student 219,MCA,Semester 4,48,6,47,3,50.94,Average
+2026-12-04 09:00:00,STU220,Sample Student 220,BCA,Semester 5,54,8,37,10,62.38,Good
+2026-12-04 09:00:00,STU221,Sample Student 221,BBA,Semester 6,58,1,53,8,41.25,Average
+2026-12-04 09:00:00,STU222,Sample Student 222,B.Tech,Semester 1,67,8,32,5,55.71,Average
+2026-12-04 09:00:00,STU223,Sample Student 223,MCA,Semester 4,80,5,66,8,64.29,Good
+2026-12-04 09:00:00,STU224,Sample Student 224,BCA,Semester 3,58,8,77,1,67.14,Good
+2026-12-04 09:00:00,STU225,Sample Student 225,BBA,Semester 4,83,4,40,7,51.79,Average
+2026-12-04 09:00:00,STU226,Sample Student 226,B.Tech,Semester 5,63,5,33,3,46.49,Average
+2026-12-04 09:00:00,STU227,Sample Student 227,MCA,Semester 4,72,1,68,1,41.86,Average
+2026-12-04 09:00:00,STU228,Sample Student 228,BCA,Semester 1,48,2,79,6,52.38,Average
+2026-12-04 09:00:00,STU229,Sample Student 229,BBA,Semester 2,64,5,94,6,72.71,Good
+2026-12-04 09:00:00,STU230,Sample Student 230,B.Tech,Semester 3,78,8,44,3,63.94,Good
+2026-12-04 09:00:00,STU231,Sample Student 231,MCA,Semester 4,96,6,56,1,59.8,Average
+2026-12-04 09:00:00,STU232,Sample Student 232,BCA,Semester 5,67,7,89,8,76.02,Excellent
+2026-12-04 09:00:00,STU233,Sample Student 233,BBA,Semester 6,88,7,70,1,68.95,Good
+2026-12-04 09:00:00,STU234,Sample Student 234,B.Tech,Semester 1,66,6,23,7,48.5,Average
+2026-12-04 09:00:00,STU235,Sample Student 235,MCA,Semester 4,60,1,82,5,52.58,Average
+2026-12-04 09:00:00,STU236,Sample Student 236,BCA,Semester 3,90,2,86,7,64.54,Good
+2026-12-04 09:00:00,STU237,Sample Student 237,BBA,Semester 4,99,7,92,6,80.26,Excellent
+2026-12-04 09:00:00,STU238,Sample Student 238,B.Tech,Semester 5,91,5,46,1,54.93,Average
+2026-12-04 09:00:00,STU239,Sample Student 239,MCA,Semester 4,45,2,74,4,51.41,Average
+2026-12-04 09:00:00,STU240,Sample Student 240,BCA,Semester 1,75,6,45,3,56.69,Average
+2026-12-04 09:00:00,STU241,Sample Student 241,BBA,Semester 2,69,6,40,1,51.24,Average
+2026-12-04 09:00:00,STU242,Sample Student 242,B.Tech,Semester 3,72,3,54,3,46.27,Average
+2026-12-04 09:00:00,STU243,Sample Student 243,MCA,Semester 4,70,6,87,3,71.87,Good
+2026-12-04 09:00:00,STU244,Sample Student 244,BCA,Semester 5,70,8,88,9,79.78,Excellent
+2026-12-04 09:00:00,STU245,Sample Student 245,BBA,Semester 6,61,7,50,1,56.95,Average
+2026-12-04 09:00:00,STU246,Sample Student 246,B.Tech,Semester 1,90,2,65,7,56.61,Average
+2026-12-04 09:00:00,STU247,Sample Student 247,MCA,Semester 4,83,1,57,8,49.65,Average
+2026-12-04 09:00:00,STU248,Sample Student 248,BCA,Semester 3,67,5,60,10,68.28,Good
+2026-12-04 09:00:00,STU249,Sample Student 249,BBA,Semester 4,65,8,66,8,72.65,Good
+2026-12-04 09:00:00,STU250,Sample Student 250,B.Tech,Semester 5,60,5,47,8,52.7,Average
+2026-12-04 09:00:00,STU251,Sample Student 251,MCA,Semester 4,93,8,48,4,63.81,Good
+2026-12-04 09:00:00,STU252,Sample Student 252,BCA,Semester 1,41,2,40,10,39.75,At Risk
+2026-12-04 09:00:00,STU253,Sample Student 253,BBA,Semester 2,69,5,50,4,56.29,Average
+2026-12-04 09:00:00,STU254,Sample Student 254,B.Tech,Semester 3,65,6,46,9,61.38,Good
+2026-12-04 09:00:00,STU255,Sample Student 255,MCA,Semester 4,86,6,95,8,79.48,Excellent
+2026-12-04 09:00:00,STU256,Sample Student 256,BCA,Semester 5,98,1,21,5,41.68,Average
+2026-12-04 09:00:00,STU257,Sample Student 257,BBA,Semester 6,63,8,32,3,55.3,Average
+2026-12-04 09:00:00,STU258,Sample Student 258,B.Tech,Semester 1,40,5,47,9,49.89,Average
+2026-12-04 09:00:00,STU259,Sample Student 259,MCA,Semester 4,57,1,47,1,26.37,At Risk
+2026-12-04 09:00:00,STU260,Sample Student 260,BCA,Semester 3,91,1,73,2,51.35,Average
+2026-12-04 09:00:00,STU261,Sample Student 261,BBA,Semester 4,65,7,54,10,70.25,Good
+2026-12-04 09:00:00,STU262,Sample Student 262,B.Tech,Semester 5,78,4,26,1,37.03,At Risk
+2026-12-04 09:00:00,STU263,Sample Student 263,MCA,Semester 4,84,2,89,1,55.99,Average
+2026-12-04 09:00:00,STU264,Sample Student 264,BCA,Semester 1,94,8,29,6,61.96,Good
+2026-12-04 09:00:00,STU265,Sample Student 265,BBA,Semester 2,52,4,78,1,57.39,Average
+2026-12-04 09:00:00,STU266,Sample Student 266,B.Tech,Semester 3,74,7,62,7,73.78,Good
+2026-12-04 09:00:00,STU267,Sample Student 267,MCA,Semester 4,73,5,62,1,57.34,Average
+2026-12-04 09:00:00,STU268,Sample Student 268,BCA,Semester 5,67,5,24,1,36.42,At Risk
+2026-12-04 09:00:00,STU269,Sample Student 269,BBA,Semester 6,90,3,66,4,54.86,Average
+2026-12-04 09:00:00,STU270,Sample Student 270,B.Tech,Semester 1,70,8,39,1,55.74,Average
+2026-12-04 09:00:00,STU271,Sample Student 271,MCA,Semester 4,51,7,37,10,62.37,Good
+2026-12-04 09:00:00,STU272,Sample Student 272,BCA,Semester 3,57,2,38,7,36.04,At Risk
+2026-12-04 09:00:00,STU273,Sample Student 273,BBA,Semester 4,55,2,20,6,31.45,At Risk
+2026-12-04 09:00:00,STU274,Sample Student 274,B.Tech,Semester 5,86,5,76,2,60.74,Good
+2026-12-04 09:00:00,STU275,Sample Student 275,MCA,Semester 4,78,3,66,8,56.81,Average
+2026-12-04 09:00:00,STU276,Sample Student 276,BCA,Semester 1,48,5,51,8,54.55,Average
+2026-12-04 09:00:00,STU277,Sample Student 277,BBA,Semester 2,100,5,48,4,54.5,Average
+2026-12-04 09:00:00,STU278,Sample Student 278,B.Tech,Semester 3,83,3,49,4,49.52,Average
+2026-12-04 09:00:00,STU279,Sample Student 279,MCA,Semester 4,63,2,31,2,34.8,At Risk
+2026-12-04 09:00:00,STU280,Sample Student 280,BCA,Semester 5,40,2,22,9,31.17,At Risk
+2026-12-04 09:00:00,STU281,Sample Student 281,BBA,Semester 6,54,5,79,9,67.11,Good
+2026-12-04 09:00:00,STU282,Sample Student 282,B.Tech,Semester 1,51,2,89,9,60.77,Good
+2026-12-04 09:00:00,STU283,Sample Student 283,MCA,Semester 4,81,7,58,2,64.0,Good
+2026-12-04 09:00:00,STU284,Sample Student 284,BCA,Semester 3,46,1,28,5,29.31,At Risk
+2026-12-04 09:00:00,STU285,Sample Student 285,BBA,Semester 4,52,1,82,5,49.71,Average
+2026-12-04 09:00:00,STU286,Sample Student 286,B.Tech,Semester 5,86,2,51,5,47.06,Average
+2026-12-04 09:00:00,STU287,Sample Student 287,MCA,Semester 4,78,7,50,9,66.81,Good
+2026-12-04 09:00:00,STU288,Sample Student 288,BCA,Semester 1,63,1,71,10,49.14,Average
+2026-12-04 09:00:00,STU289,Sample Student 289,BBA,Semester 2,75,3,27,1,36.6,At Risk
+2026-12-04 09:00:00,STU290,Sample Student 290,B.Tech,Semester 3,79,8,78,3,73.19,Good
+2026-12-04 09:00:00,STU291,Sample Student 291,MCA,Semester 4,92,1,84,2,58.02,Average
+2026-12-04 09:00:00,STU292,Sample Student 292,BCA,Semester 5,100,7,78,8,85.02,Excellent
+2026-12-04 09:00:00,STU293,Sample Student 293,BBA,Semester 6,57,6,27,7,49.33,Average
+2026-12-04 09:00:00,STU294,Sample Student 294,B.Tech,Semester 1,43,5,94,10,66.62,Good
+2026-12-04 09:00:00,STU295,Sample Student 295,MCA,Semester 4,92,3,59,5,55.5,Average
+2026-12-04 09:00:00,STU296,Sample Student 296,BCA,Semester 3,74,2,81,3,53.6,Average
+2026-12-04 09:00:00,STU297,Sample Student 297,BBA,Semester 4,57,4,72,9,62.78,Good
+2026-12-04 09:00:00,STU298,Sample Student 298,B.Tech,Semester 5,70,8,72,9,73.81,Good
+2026-12-04 09:00:00,STU299,Sample Student 299,MCA,Semester 4,61,5,64,1,54.73,Average
+2026-12-04 09:00:00,STU300,Sample Student 300,BCA,Semester 1,47,1,54,7,37.56,At Risk
